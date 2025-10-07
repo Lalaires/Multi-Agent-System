@@ -1,0 +1,19 @@
+# Core scientific stack
+numpy>=1.26
+matplotlib>=3.7
+
+# Deep learning
+torch>=2.1
+
+# RL environment interface
+gymnasium>=0.29
+
+# Visualization and UI for the GridWorld
+pygame>=2.6
+
+# Utilities
+tqdm>=4.65
+
+# Notebook tooling (to run DQN.ipynb)
+jupyterlab>=4.0
+ipykernel>=6.26
