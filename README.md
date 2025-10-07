@@ -1,4 +1,4 @@
-## Multi-Agent System — DQN for Collaborative Transport in GridWorld
+## Multi-Agent System — Reinforcement Learning (DQN) for Collaborative Transport in GridWorld
 
 ### Overview
 This project implements a cooperative multi‑agent task in a 5×5 GridWorld where four agents must share partial information (a two‑part "secret") to deliver an item to a target cell `B`. Agents of the same type share a DQN policy. The notebook `DQN.ipynb` contains the full implementation: environment, agent/DQN logic, training loop, evaluation, and visualization.
